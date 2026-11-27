@@ -1,12 +1,12 @@
 Summary:	Courier log analyzer
 Summary(pl.UTF-8):	Analizator logów couriera
 Name:		courier-analog
-Version:	0.23
+Version:	0.24
 Release:	1
 License:	GPL v3 with OpenSSL exception
 Group:		Applications/System
 Source0:	https://downloads.sourceforge.net/courier/%{name}-%{version}.tar.bz2
-# Source0-md5:	97dad18798c1e3332142d914ab7fca7b
+# Source0-md5:	145551911fd54129082bc5b7da8f76e4
 URL:		http://www.courier-mta.org/
 BuildRequires:	rpm-perlprov
 BuildRequires:	rpmbuild(macros) >= 1.745
